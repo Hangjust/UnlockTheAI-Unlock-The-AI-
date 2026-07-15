@@ -1,4 +1,4 @@
-![AICenteraijoin](./AICEnteraijoin.png)
+![AICenteraijoin](./AICEnterAIJoin.png)
 
 # 🚀 UnlockTheAI / AI-Center
 
