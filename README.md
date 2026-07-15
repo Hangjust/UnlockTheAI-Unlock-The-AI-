@@ -1,3 +1,5 @@
+![AICenteraijoin](./AICenteraijoin.png)
+
 # 🚀 UnlockTheAI / AI-Center
 
 **THE Discord for ALL AI models for free, fully legal.**  
